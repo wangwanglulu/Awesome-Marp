@@ -13,7 +13,7 @@ headingDivider: [2,3]
 <!-- _paginate: "" --> 
 <!-- _header: ![](https://wangwanglulu-1303439199.cos.ap-shanghai.myqcloud.com/sufe.png) -->
 
-# <!-- fit --> Joint vs Separate Crowdsourcing Contests
+# <!-- fit --> Specialist vs. Generalist Contests
 
 Ming Hu<sup>1</sup>, **Lu Wang**<sup>2</sup>
 <sup>1</sup>Rotman School of Management, University of Toronto
